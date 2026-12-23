@@ -210,3 +210,17 @@ Primary catalogue references include Toyota's historical vehicle lineage and Toy
 - https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200509/10029625/
 - https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200706/10041560/
 - https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200806/10048920/
+
+
+## First-generation Toyota WISH expansion — batch 2 — 2026-12-23
+
+Added 11 additional Japanese-market catalogue configurations to the first-generation WISH set. This batch focuses on previously missing 1.8L X-package and special-edition combinations:
+- 2004-04 X S Package: FF and 4WD.
+- 2005-09 facelift: X Aero Sports Package FF/4WD and X E Package FF.
+- 2006-04 X Limited: FF and 4WD.
+- 2007-06 L Edition / Aero Sports Package L Edition: 4WD counterparts.
+- 2008-06 X Aero Sports Package Limited: FF and 4WD.
+
+The records use the published 1ZZ-FE output split (132 PS / 170 Nm for FF; 125 PS / 161 Nm for 4WD), 1,794 cc displacement, 4AT, 7 seats, and catalogue curb weights of 1,300 kg (FF) / 1,400 kg (4WD). Toyota/Gazoo catalogue entries are linked per configuration. These are catalogue snapshots and special-edition records, not color variants.
+
+Batch 2 adds 11 records; first-generation WISH currently has 28 records across both batches. Coverage is still being expanded and should not be described as a complete registry of every first-generation catalogue month/package.
