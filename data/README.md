@@ -190,3 +190,23 @@ All 129 C27 records now include `catalogue_period`, a human-readable source-snap
 | 2020-12 Urban CHROME | 2 |
 | 2021-11 late lineup | 19 |
 | **Total** | **129** |
+
+
+## First-generation Toyota WISH — 2026-12-23
+
+Added an initial source-backed batch of 17 Japanese-market first-generation WISH records (ZNE10G / ZNE14G / ANE10G / ANE11W), covering the 2003 launch, early 2004 catalogues, 2004 NEO Edition, 2005 catalogue, 2007 L Edition variants, and 2008 X Limited variants.
+
+- 1.8L records use 1ZZ-FE; FF is 132 PS / 170 Nm and 4WD is 125 PS / 161 Nm.
+- 2.0L records use 1AZ-FSE (D-4), 155 PS / 192 Nm.
+- 1.8L models use 4AT; 2.0L models use CVT. Z is the 6-seat wide-body grade; other listed grades are 7-seat.
+- Factory equipment/special editions are included only where a distinct catalogue grade is documented. Paint colors are not separate records.
+- These 17 records are an initial verified batch, not yet a claim of exhaustive coverage of every first-generation WISH catalogue snapshot or every factory package. Continue expanding only when grade, model code, drivetrain, weight, and output can be supported by source material.
+
+Primary catalogue references include Toyota's historical vehicle lineage and Toyota U-Car catalogue pages:
+- https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60007858/index.html
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200301/10001678/
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200304/10004061/
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200405/10020508/
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200509/10029625/
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200706/10041560/
+- https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200806/10048920/
