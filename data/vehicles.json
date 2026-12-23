@@ -8209,5 +8209,237 @@
     "seats": 5,
     "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
     "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2013,
+    "year_end": 2019,
+    "market": "EU",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-03-18.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "A12XEL",
+      "displacement_cc": 1229,
+      "induction": "NA"
+    },
+    "power_ps": 70,
+    "torque_nm": 115,
+    "id": "opel-adam-m13-2013-12-70-5mt",
+    "grade": "1.2 70 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1101,
+    "seats": 4,
+    "notes": "自然吸気。Start/Stop ecoFLEX仕様あり。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2013,
+    "year_end": 2019,
+    "market": "EU",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-03-18.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "A14XEL",
+      "displacement_cc": 1398,
+      "induction": "NA"
+    },
+    "power_ps": 87,
+    "torque_nm": 130,
+    "id": "opel-adam-m13-2013-14-87-5mt",
+    "grade": "1.4 87 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1135,
+    "seats": 4,
+    "notes": "自然吸気。Start/Stop ecoFLEX仕様あり。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2013,
+    "year_end": 2019,
+    "market": "EU",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-03-18.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "A14XER",
+      "displacement_cc": 1398,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 130,
+    "id": "opel-adam-m13-2013-14-100-5mt",
+    "grade": "1.4 100 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1135,
+    "seats": 4,
+    "notes": "自然吸気。Start/Stop ecoFLEX仕様あり。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2013,
+    "year_end": 2019,
+    "market": "EU",
+    "transmission": "5速自動化MT（Easytronic）",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2015-06.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "A14XEL",
+      "displacement_cc": 1398,
+      "induction": "NA"
+    },
+    "power_ps": 87,
+    "torque_nm": 130,
+    "id": "opel-adam-m13-2013-14-87-easytronic",
+    "grade": "1.4 87 PS Easytronic",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1135,
+    "seats": 4,
+    "notes": "1.4 87 PSの自動化MT仕様。通常のトルクコンバーターATではない。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2013,
+    "year_end": 2018,
+    "market": "EU",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-06-30.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "A14XEL",
+      "displacement_cc": 1398,
+      "induction": "NA"
+    },
+    "power_ps": 87,
+    "torque_nm": 125,
+    "id": "opel-adam-m13-2013-14-lpg-87-5mt",
+    "grade": "1.4 LPG 87 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1178,
+    "seats": 4,
+    "notes": "ガソリン／LPGバイフューエル。LPG運転時125 Nm。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2014,
+    "year_end": 2018,
+    "market": "EU",
+    "transmission": "6MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-06-30.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "B10XFL",
+      "displacement_cc": 999,
+      "induction": "ターボ"
+    },
+    "power_ps": 90,
+    "torque_nm": 170,
+    "id": "opel-adam-m13-2014-10-90-6mt",
+    "grade": "1.0 Turbo 90 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1156,
+    "seats": 4,
+    "notes": "直噴ターボ3気筒。Start/Stop標準。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2014,
+    "year_end": 2018,
+    "market": "EU",
+    "transmission": "6MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2014-06-30.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "B10XFT",
+      "displacement_cc": 999,
+      "induction": "ターボ"
+    },
+    "power_ps": 115,
+    "torque_nm": 170,
+    "id": "opel-adam-m13-2014-10-115-6mt",
+    "grade": "1.0 Turbo 115 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1156,
+    "seats": 4,
+    "notes": "直噴ターボ3気筒。Start/Stop標準。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
+  },
+  {
+    "maker": "OPEL",
+    "name": "ADAM",
+    "generation": "M13",
+    "year_start": 2015,
+    "year_end": 2019,
+    "market": "EU",
+    "transmission": "6MT",
+    "sources": [
+      "https://www.opel-team-niedersachsen.de/media/files/Adam-A-2015-06-22a.pdf",
+      "https://assets.adac.de/Autodatenbank/GWInfo/gw0247-opel-adam-2013-2019-bericht.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "3ドアハッチバック",
+    "engine": {
+      "code": "B14NEH",
+      "displacement_cc": 1364,
+      "induction": "ターボ"
+    },
+    "power_ps": 150,
+    "torque_nm": 220,
+    "id": "opel-adam-m13-2015-s-14-turbo-150-6mt",
+    "grade": "ADAM S 1.4 Turbo 150 PS",
+    "model_code": "M13",
+    "drive": "FWD",
+    "weight_kg": 1178,
+    "seats": 4,
+    "notes": "スポーツ仕様。1.4Lターボ、Start/Stop標準。 欧州向けカタログ仕様。車両重量はエアコン装着時の代表値。"
   }
 ]
