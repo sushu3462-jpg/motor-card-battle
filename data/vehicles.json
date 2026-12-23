@@ -6529,5 +6529,1685 @@
     "seats": 6,
     "notes": "2015-05 final catalogueの国内カタログ仕様。3ZR-FAE。色違いは独立レコードにしていない。",
     "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1996-cl-2wd-5mt",
+    "grade": "CL",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1000,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1996-cl-2wd-4at",
+    "grade": "CL",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1030,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g313g-1996-cl-4wd-5mt",
+    "grade": "CL",
+    "model_code": "E-G313G",
+    "drive": "4WD",
+    "weight_kg": 1080,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g313g-1996-cl-4wd-4at",
+    "grade": "CL",
+    "model_code": "E-G313G",
+    "drive": "4WD",
+    "weight_kg": 1110,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1996-cx-2wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1020,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1996-cx-2wd-4at",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1050,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g313g-1996-cx-4wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G313G",
+    "drive": "4WD",
+    "weight_kg": 1090,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1996,
+    "year_end": 1997,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g313g-1996-cx-4wd-4at",
+    "grade": "CX",
+    "model_code": "E-G313G",
+    "drive": "4WD",
+    "weight_kg": 1120,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1996-08 launch"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1997-cl-2wd-5mt",
+    "grade": "CL",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1000,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1997-cl-2wd-4at",
+    "grade": "CL",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1030,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1997-cl-4wd-5mt",
+    "grade": "CL",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1997-cl-4wd-4at",
+    "grade": "CL",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1997-cx-2wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1020,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1997-cx-2wd-4at",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1050,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1997-cx-4wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1090,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1997-cx-4wd-4at",
+    "grade": "CX",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1120,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1997-aero-custom-2wd-5mt",
+    "grade": "エアロカスタム",
+    "model_code": "E-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1997-aero-custom-2wd-4at",
+    "grade": "エアロカスタム",
+    "model_code": "E-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1997-aero-custom-4wd-5mt",
+    "grade": "エアロカスタム",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1997,
+    "year_end": 1998,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1997-aero-custom-4wd-4at",
+    "grade": "エアロカスタム",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1997-09 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1998-cl-limited-2wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1000,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1998-cl-limited-2wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1030,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1998-cl-limited-4wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1998-cl-limited-4wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1998-cx-2wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1020,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1998-cx-2wd-4at",
+    "grade": "CX",
+    "model_code": "E-G303G",
+    "drive": "2WD",
+    "weight_kg": 1050,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1998-cx-4wd-5mt",
+    "grade": "CX",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1090,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1998-cx-4wd-4at",
+    "grade": "CX",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1120,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1998-aero-custom-2wd-5mt",
+    "grade": "エアロカスタム",
+    "model_code": "E-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1998-aero-custom-2wd-4at",
+    "grade": "エアロカスタム",
+    "model_code": "E-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1998-aero-custom-4wd-5mt",
+    "grade": "エアロカスタム",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1998,
+    "year_end": 1999,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://www.daihatsu.com/jp/news/1998/19980703-01.html",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1998-aero-custom-4wd-4at",
+    "grade": "エアロカスタム",
+    "model_code": "E-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1998-07 facelift"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1999-cl-limited-2wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G303G",
+    "drive": "2WD",
+    "weight_kg": 1000,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-1999-cl-limited-2wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G303G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1999-cl-limited-4wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-1999-cl-limited-4wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1999-cl-aero-version-2wd-5mt",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1999-cl-aero-version-2wd-4at",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1999-cl-aero-version-4wd-5mt",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1999-cl-aero-version-4wd-4at",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1999-aero-down-custom-2wd-5mt",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-1999-aero-down-custom-2wd-4at",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1999-aero-down-custom-4wd-5mt",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 1999,
+    "year_end": 2000,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://u-catch.daihatsu.co.jp/catalog/PYZAR/MODEL__199608/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-1999-aero-down-custom-4wd-4at",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "1999-09 catalogue"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-2000-cl-limited-2wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G303G",
+    "drive": "2WD",
+    "weight_kg": 1000,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g303g-2000-cl-limited-2wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G303G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-2000-cl-limited-4wd-5mt",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HE-EG",
+      "displacement_cc": 1498,
+      "induction": "NA"
+    },
+    "power_ps": 100,
+    "torque_nm": 127.5,
+    "id": "daihatsu-pyzar-g311g-2000-cl-limited-4wd-4at",
+    "grade": "CLリミテッド",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-2000-cl-aero-version-2wd-5mt",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-2000-cl-aero-version-2wd-4at",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-2000-cl-aero-version-4wd-5mt",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-2000-cl-aero-version-4wd-4at",
+    "grade": "CLエアロバージョン",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-2000-aero-down-custom-2wd-5mt",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1040,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g301g-2000-aero-down-custom-2wd-4at",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G301G",
+    "drive": "2WD",
+    "weight_kg": 1070,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "5MT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-2000-aero-down-custom-4wd-5mt",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1100,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
+  },
+  {
+    "maker": "DAIHATSU",
+    "name": "PYZAR",
+    "generation": "G301G / G303G / G311G / G313G",
+    "year_start": 2000,
+    "year_end": 2002,
+    "market": "JP",
+    "transmission": "4AT",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-DAIHATSU/car-PYZAR/",
+      "https://gazoo.com/catalog/maker/DAIHATSU/PYZAR/199608/"
+    ],
+    "verification": "verified",
+    "body_type": "コンパクトワゴン",
+    "engine": {
+      "code": "HD-EP",
+      "displacement_cc": 1589,
+      "induction": "NA"
+    },
+    "power_ps": 115,
+    "torque_nm": 140.2,
+    "id": "daihatsu-pyzar-g311g-2000-aero-down-custom-4wd-4at",
+    "grade": "エアロダウンカスタム",
+    "model_code": "GF-G311G",
+    "drive": "4WD",
+    "weight_kg": 1130,
+    "seats": 5,
+    "notes": "国内向けカタログ仕様。MT/AT、駆動方式、グレードを区別。色違いは別登録していない。",
+    "catalogue_period": "2000-09 final lineup"
   }
 ]
