@@ -260,11 +260,13 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 
 ## Daihatsu PYZAR (G301G / G303G / G311G / G313G)
 
-- Added 56 Japanese-market catalogue configurations across the 1996-08 launch, 1997-09 update, 1998-07 facelift, 1999-09 catalogue, and 2000-09 final lineup.
+- Added 32 distinct Japanese-market factory grade / drivetrain / transmission configurations across the 1996–2000 lineup.
+- Repeated catalogue snapshots with unchanged mechanical specifications are merged into one record; the supported year range and source-period span are retained. No paint-color or unchanged-catalogue duplicate records are created.
 - Covered 1.5L HE-EG (1498cc, 100PS / 127.5Nm) and 1.6L HD-EP (1589cc, 115PS / 140.2Nm), with 5MT/4AT and FF/4WD combinations where offered.
 - Early 1.5L 4WD is G313G; from the 1.6L-era update, 4WD 1.6L uses G311G. 1.5L FF uses G303G; 1.6L FF uses G301G.
 - Grades include CL, CX, Aero Custom, CL Limited, CL Aero Version, and Aero Down Custom as applicable by catalogue period.
-- Catalogue snapshots represent genuine year/grade lineup changes, not paint-color variations. Some weights are catalogue-spec values by transmission/grade; confirm a specific trim's original brochure before treating a weight as registration-level exact.
+- The initial 56 snapshot rows were audited and reduced to 32 unique specifications by merging 24 unchanged-spec repeats. The current dataset therefore avoids counting the same unchanged factory configuration multiple times.
+- Some weights are catalogue-spec values by transmission/grade; confirm a specific trim's original brochure before treating a weight as registration-level exact.
 - Sources: Daihatsu U-CATCH catalog, Daihatsu official 1998 press release, Toyota GAZOO catalog, and published engine/spec tables.
 
 
@@ -278,4 +280,5 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 - ADAM／ADAM ROCKS／ADAM ROCKS Sのエンジン・変速機別仕様を計14件収録。
 - 1.2、1.4 87PS/100PS、1.4 LPG、1.0 Turbo 90PS/115PS、1.4 Turbo 150PS（S系）を対象。
 - 色・内装パッケージ違いは独立車両として登録していない。車両重量はエアコン装着時の代表値。
-- 総登録件数（この更新時点）：273件。
+- パイザーの同一仕様カタログ重複24件を統合し、パイザーは32件に整理。
+- 総登録件数（この更新時点）：249件。
