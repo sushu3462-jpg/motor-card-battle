@@ -54,3 +54,27 @@ footer { border-top: 1px solid var(--line); color: var(--muted); padding: 24px 5
   .hero { padding-top: 48px; }
   .tab { flex: 1; padding: 12px 6px; font-size: .9rem; }
 }
+.hero-pills,.button-row,.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hero-pills span{font-size:.68rem;color:var(--muted);border:1px solid var(--line);padding:7px 10px;border-radius:99px}
+.toolbar{margin:0 0 18px}.toolbar input{flex:1;min-width:220px}
+input,select,textarea{width:100%;background:#0d141d;color:var(--text);border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit}
+.toolbar select{width:auto;min-width:130px}
+.surface{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.surface label{display:block;color:var(--muted);font-size:.82rem;margin:14px 0 7px}
+.surface h3{margin:0 0 14px}.subtle,.hint{color:var(--muted);font-size:.82rem}.hint{line-height:1.7}
+.tuning-layout{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.primary,.secondary{border-radius:9px;padding:12px 18px;font-weight:800;margin-top:14px}
+.primary{background:var(--accent);color:#17130d;border:1px solid var(--accent)}
+.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+.base-spec{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;color:var(--muted);font-size:.85rem}
+.part-list{display:grid;gap:8px;margin:10px 0 18px}
+.part-row{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:.86rem}
+.stat-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}
+.stat{background:var(--surface-2);padding:12px;border-radius:9px}.stat b{display:block;font-size:1.15rem;margin-top:4px}
+.battle-box{max-width:680px}.battle-result{margin-top:20px;padding:20px;border-radius:12px;background:var(--surface-2);line-height:1.8}
+.battle-result strong{color:var(--accent-2);font-size:1.2rem}
+textarea{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.82rem;line-height:1.5;resize:vertical}
+.data-rules ul{color:var(--muted);line-height:1.9;padding-left:1.3rem}
+.car-card .record-status{font-size:.68rem;color:var(--accent-2);margin-top:10px}
+.car-card button{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:7px;padding:7px 10px;margin-top:12px}
+@media(max-width:760px){.tuning-layout{grid-template-columns:1fr}.surface{padding:16px}.section-heading{gap:12px;align-items:start}}
