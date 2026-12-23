@@ -256,3 +256,13 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 - 2.0Z is a 6-seat configuration; the 1.8 grades listed here are 7-seat.
 - The second-generation WISH project batch now covers the launch and selected major catalogue updates through the final 2015-05 lineup. This is not a claim that every monthly catalogue revision, dealer option, or welfare conversion is represented. Color-only variants are not separate records.
 - Sources include Toyota catalogue pages and the official 2015 specification sheet.
+
+
+## Daihatsu PYZAR (G301G / G303G / G311G / G313G)
+
+- Added 56 Japanese-market catalogue configurations across the 1996-08 launch, 1997-09 update, 1998-07 facelift, 1999-09 catalogue, and 2000-09 final lineup.
+- Covered 1.5L HE-EG (1498cc, 100PS / 127.5Nm) and 1.6L HD-EP (1589cc, 115PS / 140.2Nm), with 5MT/4AT and FF/4WD combinations where offered.
+- Early 1.5L 4WD is G313G; from the 1.6L-era update, 4WD 1.6L uses G311G. 1.5L FF uses G303G; 1.6L FF uses G301G.
+- Grades include CL, CX, Aero Custom, CL Limited, CL Aero Version, and Aero Down Custom as applicable by catalogue period.
+- Catalogue snapshots represent genuine year/grade lineup changes, not paint-color variations. Some weights are catalogue-spec values by transmission/grade; confirm a specific trim's original brochure before treating a weight as registration-level exact.
+- Sources: Daihatsu U-CATCH catalog, Daihatsu official 1998 press release, Toyota GAZOO catalog, and published engine/spec tables.
