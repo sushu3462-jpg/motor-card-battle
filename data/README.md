@@ -32,3 +32,19 @@ Optional useful fields: `torque_nm`, `body_type`, `model_code`, `fuel_type`, `ge
 - Review duplicate IDs and same-spec records before adding.
 
 The in-app JSON importer currently requires a source URL and core identity/performance fields so incomplete records cannot silently enter the catalogue. The browser stores imported records locally; it does not automatically commit them back to GitHub.
+
+
+## First sourced dataset: Nissan Serena C27 (2018–2019 catalogue specification)
+
+The initial committed catalogue contains 16 distinct drivetrain/grade records based on Nissan's archived Japanese specification sheet:
+- 7 gasoline / S-HYBRID 2WD grade records
+- 5 gasoline / S-HYBRID 4WD grade records
+- 4 e-POWER 2WD grade records
+
+Source: https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf
+
+The source's grade lineup, model codes, drivetrain, engine/motor data and vehicle weights are represented as separate fields. A grade offered in both 2WD and 4WD is represented by two records because drivetrain and model code differ. Paint colours are not separate records.
+
+For e-POWER, `power_ps` and `torque_nm` represent the traction motor (EM57: 136 PS / 320 Nm); the HR12DE is recorded separately as the generator engine (84 PS / 103 Nm). For gasoline S-HYBRID, the MR20DD engine is recorded at 150 PS / 200 Nm; the SM24 assist motor is noted separately in the record notes rather than added to engine output.
+
+Scope note: these are the 2018 September specification-sheet lineup records, not a claim that every C27 year/update or AUTECH/NISMO conversion has been catalogued. Later model-year changes must be added as separately sourced batches.
