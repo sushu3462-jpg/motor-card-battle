@@ -117,3 +117,15 @@ Sources:
 - AUTECH Rider 30th Anniversary brochure/specification: https://www.autech.co.jp/history/sv/serena_rider_30th.pdf
 
 The ProPILOT Edition is treated as an equipment/package variation of the corresponding mechanical grade, not duplicated as a separate powertrain/vehicle configuration. Standard launch weights are taken from the Nissan C27 specification sheet; AUTECH Rider weights are from AUTECH's specification tables.
+
+
+## Nissan Serena C27 — 2017 Rider series
+
+Added all six configurations listed in Nissan's Rider series specification sheet:
+- ライダー 2WD / 4WD
+- ライダー Vセレクション 2WD / 4WD
+- ライダー Vセレクション ブラックレザー 2WD / 4WD
+
+Source: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf
+
+The three equipment/grade names are separate because Nissan lists distinct factory Rider series specifications and published curb weights. ProPILOT Edition is not split as a separate mechanical record.
