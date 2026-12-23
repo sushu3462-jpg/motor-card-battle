@@ -5599,5 +5599,935 @@
     "seats": 6,
     "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
     "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2010,
+    "year_end": 2011,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201004/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2010-1-8x-hid-2wd",
+    "grade": "1.8X HIDセレクション",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "国内向けメーカー設定仕様。色違いは独立レコードにしていない。",
+    "catalogue_period": "2010-04 X HID selection"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2010,
+    "year_end": 2011,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201004/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2010-1-8x-hid-4wd",
+    "grade": "1.8X HIDセレクション",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "国内向けメーカー設定仕様。色違いは独立レコードにしていない。",
+    "catalogue_period": "2010-04 X HID selection"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2011,
+    "year_end": 2012,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201110/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2011-1-8s-2wd",
+    "grade": "1.8S モノトーン",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1370,
+    "seats": 7,
+    "notes": "国内向けメーカー設定仕様。色違いは独立レコードにしていない。",
+    "catalogue_period": "2011-10 S Monotone"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2011,
+    "year_end": 2012,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201110/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge25w-2011-1-8s-4wd",
+    "grade": "1.8S モノトーン",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "国内向けメーカー設定仕様。色違いは独立レコードにしていない。",
+    "catalogue_period": "2011-10 S Monotone"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2012-1-8x-2wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2012-1-8x-4wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2012-1-8g-2wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2012-1-8g-4wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2012-1-8a-2wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2012-1-8a-4wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2012-1-8s-2wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1370,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2012-1-8s-4wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2012-04 faceliftの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2012,
+    "year_end": 2014,
+    "market": "JP",
+    "transmission": "Super CVT-i（スポーツモード付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201204/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "3ZR-FAE",
+      "displacement_cc": 1986,
+      "induction": "NA"
+    },
+    "power_ps": 152,
+    "torque_nm": 193,
+    "id": "toyota-wish-zge2-zge22w-2012-2-0z-2wd",
+    "grade": "2.0Z",
+    "model_code": "DBA-ZGE22W",
+    "drive": "2WD",
+    "weight_kg": 1430,
+    "seats": 6,
+    "notes": "2012-04 faceliftの国内カタログ仕様。3ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2012-04 facelift"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2014-1-8x-2wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2014-1-8x-4wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2014-1-8g-2wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2014-1-8g-4wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2014-1-8a-2wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2014-1-8a-4wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2014-1-8s-2wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1370,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2014-1-8s-4wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2014-04 catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2014,
+    "year_end": 2015,
+    "market": "JP",
+    "transmission": "Super CVT-i（スポーツモード付）",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/201404/",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "3ZR-FAE",
+      "displacement_cc": 1986,
+      "induction": "NA"
+    },
+    "power_ps": 152,
+    "torque_nm": 193,
+    "id": "toyota-wish-zge2-zge22w-2014-2-0z-2wd",
+    "grade": "2.0Z",
+    "model_code": "DBA-ZGE22W",
+    "drive": "2WD",
+    "weight_kg": 1430,
+    "seats": 6,
+    "notes": "2014-04 catalogueの国内カタログ仕様。3ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2014-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2015-1-8x-2wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2015-1-8x-4wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20g-2015-1-8g-2wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25g-2015-1-8g-4wd",
+    "grade": "1.8G",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2015-1-8a-2wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1350,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2015-1-8a-4wd",
+    "grade": "1.8A",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 143,
+    "torque_nm": 173,
+    "id": "toyota-wish-zge2-zge20w-2015-1-8s-2wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1370,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（7速スポーツシーケンシャルシフト付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 130,
+    "torque_nm": 161,
+    "id": "toyota-wish-zge2-zge25w-2015-1-8s-4wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1450,
+    "seats": 7,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。2ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2015,
+    "year_end": 2017,
+    "market": "JP",
+    "transmission": "Super CVT-i（スポーツモード付）",
+    "sources": [
+      "https://toyota.jp/pages/contents/wish/002_p_011/pdf/spec/wish_spec201505.pdf",
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "3ZR-FAE",
+      "displacement_cc": 1986,
+      "induction": "NA"
+    },
+    "power_ps": 152,
+    "torque_nm": 193,
+    "id": "toyota-wish-zge2-zge22w-2015-2-0z-2wd",
+    "grade": "2.0Z",
+    "model_code": "DBA-ZGE22W",
+    "drive": "2WD",
+    "weight_kg": 1430,
+    "seats": 6,
+    "notes": "2015-05 final catalogueの国内カタログ仕様。3ZR-FAE。色違いは独立レコードにしていない。",
+    "catalogue_period": "2015-05 final catalogue"
   }
 ]
