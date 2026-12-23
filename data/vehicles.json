@@ -3965,5 +3965,173 @@
     ],
     "verification": "verified",
     "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー",
+    "model_code": "DAA-CGC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1700,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1790,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-v-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー Vセレクション",
+    "model_code": "DAA-CGC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1710,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-v-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー Vセレクション",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1790,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-v-black-leather-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー Vセレクション ブラックレザー",
+    "model_code": "DAA-CGC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1730,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。"
+  },
+  {
+    "id": "nissan-serena-c27-2017-rider-v-black-leather-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2017,
+    "year_end": 2018,
+    "market": "JP",
+    "grade": "ライダー Vセレクション ブラックレザー",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1800,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
   }
 ]
