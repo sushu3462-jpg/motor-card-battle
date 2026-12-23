@@ -87,3 +87,17 @@ Sources:
 - 2021 XV Aero: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_xv_aero_specsheet.pdf
 
 AUTECH Safety Package is an equipment/package variation and is not split into another vehicle record. For AUTECH, the published curb weight is used as the catalogue design value; Nissan notes that actual registered weight can vary because AUTECH vehicles are individually inspected/registered. Package-dependent alternate weights are not separate records.
+
+
+## Nissan Serena C27 — early specifications (2017–2018)
+
+Added two earlier Japanese-market catalogue periods:
+
+- **2017 late catalogue:** 12 standard configurations (S 2WD; X, X Vセレクション, G, ハイウェイスター, ハイウェイスター Vセレクション in 2WD/4WD; ハイウェイスター G 2WD).
+- **2018-02 catalogue:** 16 standard configurations (11 2WD including four e-POWER grades; five gasoline/S-HYBRID 4WD configurations).
+
+Sources:
+- 2017 late C27 official specification sheet: https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf
+- 2018-02 C27 official specification sheet: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1802/pdf/serena_specsheet.pdf
+
+The 2018-02 records are kept distinct from the September 2018 snapshot because grade names, model codes, and published curb weights differ. The 2017 data is explicitly a late-2017 catalogue period; it is not used as a proxy for the August 2016 launch lineup.
