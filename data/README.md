@@ -48,3 +48,21 @@ The source's grade lineup, model codes, drivetrain, engine/motor data and vehicl
 For e-POWER, `power_ps` and `torque_nm` represent the traction motor (EM57: 136 PS / 320 Nm); the HR12DE is recorded separately as the generator engine (84 PS / 103 Nm). For gasoline S-HYBRID, the MR20DD engine is recorded at 150 PS / 200 Nm; the SM24 assist motor is noted separately in the record notes rather than added to engine output.
 
 Scope note: these are the 2018 September specification-sheet lineup records, not a claim that every C27 year/update or AUTECH/NISMO conversion has been catalogued. Later model-year changes must be added as separately sourced batches.
+
+
+## Nissan Serena C27 — additional factory specification batches
+
+Added verified Japanese-market standard-grade records from Nissan's official archived specification sheets:
+
+- **2019-08 facelift specification:** 17 configurations (12 2WD including e-POWER; 5 gasoline/S-HYBRID 4WD).
+- **2020-08 specification improvement:** 17 configurations (12 2WD including e-POWER; 5 gasoline/S-HYBRID 4WD).
+- **2021-11 late C27 lineup:** 9 configurations (6 2WD; 3 gasoline/S-HYBRID 4WD).
+
+Sources:
+- 2019-08-01: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_specsheet.pdf
+- 2020-08-17: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_specsheet.pdf
+- 2021-11-24: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_specsheet.pdf
+
+The 2019, 2020 and 2021 catalog snapshots are kept as separate period records because Nissan's model codes, available grades and/or published curb weights change. e-POWER records use EM57 traction-motor output (136 PS / 320 Nm) as the vehicle's driving output; HR12DE is recorded as the 84 PS / 103 Nm generator engine. S-HYBRID records use MR20DD driving-engine output (150 PS / 200 Nm), with SM24 assist motor data kept separately. Color-only variations and option-package permutations are not separate vehicle records.
+
+**Coverage note:** this update adds standard factory grades only. AUTECH, AUTECH SPORTS SPEC, Urban CHROME, XV Aero, early 2016–2018 catalog periods and special/conversion vehicles still require separate source-by-source ingestion. Do not treat this file as the complete C27 production history yet.
