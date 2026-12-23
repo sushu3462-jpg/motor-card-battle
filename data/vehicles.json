@@ -4133,5 +4133,89 @@
     ],
     "verification": "verified",
     "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2018-feb-autech-2wd",
+    "grade": "AUTECH",
+    "drive": "2WD",
+    "weight": 1700,
+    "model": "DAA-GC27",
+    "notes": "2018年2月発売の初期AUTECH。ベース車はセレナ X。",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2018,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
+    ],
+    "verification": "verified"
+  },
+  {
+    "id": "nissan-serena-c27-2018-feb-autech-4wd",
+    "grade": "AUTECH",
+    "drive": "4WD",
+    "weight": 1780,
+    "model": "DAA-GNC27",
+    "notes": "2018年2月発売の初期AUTECH。ベース車はセレナ X。オートコントロール4WD。",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2018,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
+    ],
+    "verification": "verified"
+  },
+  {
+    "id": "nissan-serena-c27-2018-feb-autech-sports-spec-2wd",
+    "grade": "AUTECH SPORTS SPEC",
+    "drive": "2WD",
+    "weight": 1740,
+    "model": "DAA-GC27",
+    "notes": "2018年2月発売のAUTECH SPORTS SPEC。専用ECM・サスペンション・ボディ補強等。",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2018,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
+    ],
+    "verification": "verified"
   }
 ]
