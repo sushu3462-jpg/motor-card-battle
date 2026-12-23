@@ -159,3 +159,17 @@ Current vehicles.json contains **129 verified Japanese-market C27 Serena passeng
 All 129 entries have a unique ID and the required grade, model code, drivetrain, year period, engine, power, torque, curb weight, seating capacity, source URL and verified status. Catalogue snapshots remain separate where grade availability, model code or published specification changes.
 
 **Scope boundary:** this checkpoint covers Japanese-market passenger-car grades and the documented Rider/AUTECH/Urban CHROME/XV Aero derivatives. It does not yet enumerate every Life Care Vehicle (LV) conversion, step-type conversion, wheelchair/seat-lift conversion, commercial/base-B derivative, or every equipment-only package. ProPILOT and Safety Package variations are not duplicated when the underlying vehicle specification is unchanged. Those conversion/body variants require their own separate source-backed batch before claiming every C27 catalogued body configuration is covered.
+
+
+## C27 data audit — 2026-12-23
+
+A post-ingestion audit checked required fields, unique IDs, source URL formats, numeric specs, catalogue-period grouping, and selected official specification tables. Corrections applied:
+- 2017 Rider 2WD entries corrected from the invalid `DAA-CGC27` to Nissan's published `DAA-GC27` model code.
+- 2018-02 e-POWER XV corrected from `DAA-HC27` to `DAA-HFC27`; the official February 2018 specification sheet lists e-POWER X as HC27 and e-POWER XV / e-POWER Highway STAR variants as HFC27.
+- 2016 Rider and Rider 30th Anniversary records now cite their actual AUTECH specification brochures and launch material rather than the generic Nissan Serena launch release alone.
+
+Audit caveats:
+- February 2018 and September 2018 are separate catalogue snapshots even though both have `year_start: 2018`; their IDs preserve the distinction. The schema does not yet carry a dedicated month-level catalogue date field.
+- The standard grade snapshots and AUTECH/Urban CHROME/XV Aero PDFs are published catalogue snapshots, not a VIN-level or every-month production registry.
+- AUTECH/Rider curb weights are catalogue design values; AUTECH explicitly notes that actual registered weight can vary after individual inspection/registration.
+- This audit validates structure and the cited source tables sampled here; it does not certify every field in every one of the 129 rows as independently rechecked.
