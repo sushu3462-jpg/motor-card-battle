@@ -23,7 +23,8 @@ const PARTS = [
 const $ = (id) => document.getElementById(id);
 const clone = (v) => JSON.parse(JSON.stringify(v));
 function readStore(key,fallback){try{const v=JSON.parse(localStorage.getItem(key));return v??fallback}catch{return fallback}}
-let catalogueCars = [];\nlet importedCars = readStore(STORAGE.cars,[]);
+let catalogueCars = [];
+let importedCars = readStore(STORAGE.cars,[]);
 let tunes = readStore(STORAGE.tunes,{});
 let cars = [...DEMO_CARS,...catalogueCars,...importedCars];
 let activeTuneId = cars[0]?.id || "";
@@ -94,7 +95,10 @@ function battle(){
  else detail=title(a)+"："+sa.toFixed(1)+" pt<br>"+title(b)+"："+sb.toFixed(1)+" pt";
  $("battle-result").innerHTML=detail+"<br><br><strong>"+(Math.abs(sa-sb)<.01?"DRAW":(win?safe(a.name):safe(b.name))+" WIN!")+"</strong><p class='hint'>※ゲーム内の簡易計算。実測タイムや実車性能の予測値ではありません。</p>";
 }
-async function loadCatalogue(){\n try{const response=await fetch("./data/vehicles.json");if(!response.ok)throw new Error("catalogue unavailable");const records=await response.json();if(Array.isArray(records)){catalogueCars=records.filter(c=>c&&c.verification==="verified");cars=[...DEMO_CARS,...catalogueCars,...importedCars];renderAll();}}catch(error){console.info("Static catalogue could not be loaded; use the JSON importer if running locally.");}\n}\nfunction renderAll(){
+async function loadCatalogue(){
+ try{const response=await fetch("./data/vehicles.json");if(!response.ok)throw new Error("catalogue unavailable");const records=await response.json();if(Array.isArray(records)){catalogueCars=records.filter(c=>c&&c.verification==="verified");cars=[...DEMO_CARS,...catalogueCars,...importedCars];renderAll();}}catch(error){console.info("Static catalogue could not be loaded; use the JSON importer if running locally.");}
+}
+function renderAll(){
  renderGarage();carOptions($("tune-car"),activeTuneId);carOptions($("battle-car-a"),cars[0]?.id);carOptions($("battle-car-b"),cars[1]?.id||cars[0]?.id);
  $("database-count").textContent=catalogueCars.length+" catalogue + "+importedCars.filter(c=>c.verification==="verified").length+" verified imported";
  renderTuning();
@@ -105,7 +109,9 @@ $("tune-car").addEventListener("change",e=>{activeTuneId=e.target.value;renderTu
 $("part-category").addEventListener("change",renderTuning);
 $("install-part").addEventListener("click",()=>{
  const c=cars.find(x=>x.id===activeTuneId),group=PARTS.find(p=>p.category===$("part-category").value),part=group?.items[Number($("part-choice").value)];if(!c||!part)return;
- const equipped=installed(c);equipped[group.category]={name:part[0],effects:part.slice(1)};tunes[c.id]=equipped;save();renderAll();\nloadCatalogue();\n});
+ const equipped=installed(c);equipped[group.category]={name:part[0],effects:part.slice(1)};tunes[c.id]=equipped;save();renderAll();
+loadCatalogue();
+});
 $("reset-tuning").addEventListener("click",()=>{delete tunes[activeTuneId];save();renderAll()});
 $("import-vehicles").addEventListener("click",importJSON);$("export-vehicles").addEventListener("click",exportJSON);$("run-battle").addEventListener("click",battle);
 renderAll();
