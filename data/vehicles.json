@@ -25,7 +25,8 @@
     "drive": "2WD",
     "weight_kg": 1630,
     "seats": 8,
-    "notes": "MR20DD engine; S grade does not use S-HYBRID."
+    "notes": "MR20DD engine; S grade does not use S-HYBRID.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -53,7 +54,8 @@
     "drive": "2WD",
     "weight_kg": 1650,
     "seats": 8,
-    "notes": "MR20DD engine; S grade does not use S-HYBRID."
+    "notes": "MR20DD engine; S grade does not use S-HYBRID.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -81,7 +83,8 @@
     "drive": "2WD",
     "weight_kg": 1680,
     "seats": 8,
-    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -109,7 +112,8 @@
     "drive": "2WD",
     "weight_kg": 1680,
     "seats": 8,
-    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -137,7 +141,8 @@
     "drive": "2WD",
     "weight_kg": 1650,
     "seats": 8,
-    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -165,7 +170,8 @@
     "drive": "2WD",
     "weight_kg": 1690,
     "seats": 8,
-    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -193,7 +199,8 @@
     "drive": "2WD",
     "weight_kg": 1700,
     "seats": 8,
-    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS.",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -221,7 +228,8 @@
     "drive": "4WD",
     "weight_kg": 1740,
     "seats": 8,
-    "notes": "オートコントロール4WD。"
+    "notes": "オートコントロール4WD。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -249,7 +257,8 @@
     "drive": "4WD",
     "weight_kg": 1770,
     "seats": 8,
-    "notes": "オートコントロール4WD。"
+    "notes": "オートコントロール4WD。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -277,7 +286,8 @@
     "drive": "4WD",
     "weight_kg": 1770,
     "seats": 8,
-    "notes": "オートコントロール4WD。"
+    "notes": "オートコントロール4WD。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -305,7 +315,8 @@
     "drive": "4WD",
     "weight_kg": 1740,
     "seats": 8,
-    "notes": "オートコントロール4WD。"
+    "notes": "オートコントロール4WD。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -333,7 +344,8 @@
     "drive": "4WD",
     "weight_kg": 1770,
     "seats": 8,
-    "notes": "オートコントロール4WD。"
+    "notes": "オートコントロール4WD。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -368,7 +380,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -403,7 +416,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -438,7 +452,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -473,7 +488,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。",
+    "catalogue_period": "2018-09 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -508,7 +524,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -543,7 +560,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -578,7 +596,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -613,7 +632,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -648,7 +668,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -683,7 +704,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -717,7 +739,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -751,7 +774,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -785,7 +809,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -819,7 +844,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -853,7 +879,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -887,7 +914,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -921,7 +949,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -955,7 +984,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -989,7 +1019,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -1023,7 +1054,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -1057,7 +1089,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -1092,7 +1125,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1127,7 +1161,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1162,7 +1197,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1197,7 +1233,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1232,7 +1269,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1267,7 +1305,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1301,7 +1340,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1335,7 +1375,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1369,7 +1410,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1403,7 +1445,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1437,7 +1480,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1471,7 +1515,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1505,7 +1550,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1539,7 +1585,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1573,7 +1620,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1607,7 +1655,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1641,7 +1690,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -1676,7 +1726,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1711,7 +1762,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1746,7 +1798,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1780,7 +1833,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1814,7 +1868,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1848,7 +1903,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1882,7 +1938,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1916,7 +1973,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1950,7 +2008,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -1984,7 +2043,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -2018,7 +2078,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。オートコントロール4WD。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -2052,7 +2113,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -2087,7 +2149,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。",
+    "catalogue_period": "2019-08 facelift"
   },
   {
     "maker": "NISSAN",
@@ -2121,7 +2184,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -2155,7 +2219,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -2189,7 +2254,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -2224,7 +2290,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -2259,7 +2326,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。",
+    "catalogue_period": "2020-08 specification update"
   },
   {
     "maker": "NISSAN",
@@ -2293,7 +2361,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2327,7 +2396,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2361,7 +2431,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2396,7 +2467,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2431,7 +2503,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2466,7 +2539,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。",
+    "catalogue_period": "2020-12 Urban CHROME"
   },
   {
     "maker": "NISSAN",
@@ -2500,7 +2574,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。",
+    "catalogue_period": "2020-12 Urban CHROME"
   },
   {
     "maker": "NISSAN",
@@ -2535,7 +2610,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2569,7 +2645,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2604,7 +2681,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。XV エアロ専用架装仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。XV エアロ専用架装仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2638,7 +2716,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2672,7 +2751,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。オートコントロール4WD。",
+    "catalogue_period": "2021-11 late lineup"
   },
   {
     "maker": "NISSAN",
@@ -2700,7 +2780,8 @@
     "drive": "2WD",
     "weight_kg": 1630,
     "seats": 8,
-    "notes": "MR20DDガソリン車（S-HYBRID非搭載）。2017年後期カタログ仕様。"
+    "notes": "MR20DDガソリン車（S-HYBRID非搭載）。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2734,7 +2815,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2768,7 +2850,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2802,7 +2885,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2836,7 +2920,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2870,7 +2955,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2904,7 +2990,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2938,7 +3025,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -2972,7 +3060,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3006,7 +3095,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3040,7 +3130,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3074,7 +3165,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2017年後期カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3109,7 +3201,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3144,7 +3237,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3179,7 +3273,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3214,7 +3309,8 @@
       "power_ps": 136,
       "torque_nm": 320
     },
-    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。"
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3242,7 +3338,8 @@
     "drive": "2WD",
     "weight_kg": 1630,
     "seats": 8,
-    "notes": "MR20DDガソリン車（S-HYBRID非搭載）。2018年2月カタログ仕様。"
+    "notes": "MR20DDガソリン車（S-HYBRID非搭載）。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3276,7 +3373,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3310,7 +3408,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3344,7 +3443,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3378,7 +3478,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3412,7 +3513,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3446,7 +3548,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3480,7 +3583,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3514,7 +3618,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3548,7 +3653,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3582,7 +3688,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "maker": "NISSAN",
@@ -3616,7 +3723,8 @@
       "power_ps": 2.6,
       "torque_nm": 48
     },
-    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。",
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "id": "nissan-serena-c27-2016-s-2wd",
@@ -3645,7 +3753,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-x-2wd",
@@ -3674,7 +3783,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-g-2wd",
@@ -3703,7 +3813,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-hs-2wd",
@@ -3732,7 +3843,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-hsg-2wd",
@@ -3761,7 +3873,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-x-4wd",
@@ -3790,7 +3903,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-g-4wd",
@@ -3819,7 +3933,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-hs-4wd",
@@ -3848,7 +3963,8 @@
       "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "2016年8月C27発売時の標準グレード。"
+    "notes": "2016年8月C27発売時の標準グレード。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-rider-2wd",
@@ -3877,7 +3993,8 @@
       "https://www.autech.co.jp/release/20160824_01.html"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダー。ベース車はセレナ X。"
+    "notes": "AUTECH架装のライダー。ベース車はセレナ X。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-rider-4wd",
@@ -3906,7 +4023,8 @@
       "https://www.autech.co.jp/release/20160824_01.html"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダー。ベース車はセレナ X。オートコントロール4WD。"
+    "notes": "AUTECH架装のライダー。ベース車はセレナ X。オートコントロール4WD。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-rider-30th-2wd",
@@ -3935,7 +4053,8 @@
       "https://www.autech.co.jp/history/sv/serena_rider_30th_anniversary_2016.html"
     ],
     "verification": "verified",
-    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。"
+    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2016-rider-30th-4wd",
@@ -3964,7 +4083,8 @@
       "https://www.autech.co.jp/history/sv/serena_rider_30th_anniversary_2016.html"
     ],
     "verification": "verified",
-    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。オートコントロール4WD。"
+    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。オートコントロール4WD。",
+    "catalogue_period": "2016-08 launch"
   },
   {
     "id": "nissan-serena-c27-2017-rider-2wd",
@@ -3992,7 +4112,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。"
+    "notes": "AUTECH架装のライダーシリーズ。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2017-rider-4wd",
@@ -4020,7 +4141,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2017-rider-v-2wd",
@@ -4048,7 +4170,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。"
+    "notes": "AUTECH架装のライダーシリーズ。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2017-rider-v-4wd",
@@ -4076,7 +4199,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2017-rider-v-black-leather-2wd",
@@ -4104,7 +4228,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。"
+    "notes": "AUTECH架装のライダーシリーズ。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2017-rider-v-black-leather-4wd",
@@ -4132,7 +4257,8 @@
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf"
     ],
     "verification": "verified",
-    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。"
+    "notes": "AUTECH架装のライダーシリーズ。オートコントロール4WD。",
+    "catalogue_period": "2017 late catalogue"
   },
   {
     "id": "nissan-serena-c27-2018-feb-autech-2wd",
@@ -4160,7 +4286,8 @@
     ],
     "verification": "verified",
     "model_code": "DAA-GC27",
-    "weight_kg": 1700
+    "weight_kg": 1700,
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "id": "nissan-serena-c27-2018-feb-autech-4wd",
@@ -4188,7 +4315,8 @@
     ],
     "verification": "verified",
     "model_code": "DAA-GNC27",
-    "weight_kg": 1780
+    "weight_kg": 1780,
+    "catalogue_period": "2018-02 catalogue"
   },
   {
     "id": "nissan-serena-c27-2018-feb-autech-sports-spec-2wd",
@@ -4216,6 +4344,7 @@
     ],
     "verification": "verified",
     "model_code": "DAA-GC27",
-    "weight_kg": 1740
+    "weight_kg": 1740,
+    "catalogue_period": "2018-02 catalogue"
   }
 ]
