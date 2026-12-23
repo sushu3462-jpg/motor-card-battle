@@ -3617,5 +3617,353 @@
       "torque_nm": 48
     },
     "notes": "MR20DD + SM24スマートシンプルハイブリッド。2018年2月カタログ仕様。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-s-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "S",
+    "model_code": "DBA-C27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1630,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-x-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "X",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1650,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-g-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "G",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1680,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-hs-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ハイウェイスター",
+    "model_code": "DAA-GFC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1650,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-hsg-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ハイウェイスター G",
+    "model_code": "DAA-GFC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1700,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-x-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "X",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1740,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-g-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "G",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1770,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-hs-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ハイウェイスター",
+    "model_code": "DAA-GFNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1740,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2016年8月C27発売時の標準グレード。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-rider-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ライダー",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1700,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダー。ベース車はセレナ X。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-rider-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ライダー",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1790,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf"
+    ],
+    "verification": "verified",
+    "notes": "AUTECH架装のライダー。ベース車はセレナ X。オートコントロール4WD。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-rider-30th-2wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ライダー オーテック30周年特別仕様車",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1720,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。"
+  },
+  {
+    "id": "nissan-serena-c27-2016-rider-30th-4wd",
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2016,
+    "year_end": 2017,
+    "market": "JP",
+    "grade": "ライダー オーテック30周年特別仕様車",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "transmission": "エクストロニックCVT",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "weight_kg": 1800,
+    "seats": 8,
+    "body_type": "ミニバン",
+    "sources": [
+      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
+      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf"
+    ],
+    "verification": "verified",
+    "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。オートコントロール4WD。"
   }
 ]
