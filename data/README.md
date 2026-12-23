@@ -129,3 +129,14 @@ Added all six configurations listed in Nissan's Rider series specification sheet
 Source: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_rider_specification.pdf
 
 The three equipment/grade names are separate because Nissan lists distinct factory Rider series specifications and published curb weights. ProPILOT Edition is not split as a separate mechanical record.
+
+
+## Nissan Serena C27 — 2018 AUTECH introduction
+
+Added the initial AUTECH lineup released in February 2018:
+- AUTECH 2WD (1700 kg)
+- AUTECH 4WD (1780 kg)
+- AUTECH SPORTS SPEC 2WD (1740 kg)
+
+Source: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf
+These are kept separate from the later 2019 facelift AUTECH records because the published curb weights and specification period differ.
