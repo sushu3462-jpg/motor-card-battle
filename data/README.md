@@ -272,3 +272,10 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 - 欧州市場向けのエンジン／変速機別仕様を8件追加。
 - 1.2、1.4 87PS/100PS、1.4 LPG、1.0 Turbo 90PS/115PS、1.4 TurboのADAM Sを収録。
 - 色・内装パッケージ違いは独立車両として登録していない。
+
+
+## Opel ADAM (M13) — Europe
+- ADAM／ADAM ROCKS／ADAM ROCKS Sのエンジン・変速機別仕様を計14件収録。
+- 1.2、1.4 87PS/100PS、1.4 LPG、1.0 Turbo 90PS/115PS、1.4 Turbo 150PS（S系）を対象。
+- 色・内装パッケージ違いは独立車両として登録していない。車両重量はエアコン装着時の代表値。
+- 総登録件数（この更新時点）：273件。
