@@ -266,3 +266,9 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 - Grades include CL, CX, Aero Custom, CL Limited, CL Aero Version, and Aero Down Custom as applicable by catalogue period.
 - Catalogue snapshots represent genuine year/grade lineup changes, not paint-color variations. Some weights are catalogue-spec values by transmission/grade; confirm a specific trim's original brochure before treating a weight as registration-level exact.
 - Sources: Daihatsu U-CATCH catalog, Daihatsu official 1998 press release, Toyota GAZOO catalog, and published engine/spec tables.
+
+
+## Opel ADAM (M13)
+- 欧州市場向けのエンジン／変速機別仕様を8件追加。
+- 1.2、1.4 87PS/100PS、1.4 LPG、1.0 Turbo 90PS/115PS、1.4 TurboのADAM Sを収録。
+- 色・内装パッケージ違いは独立車両として登録していない。
