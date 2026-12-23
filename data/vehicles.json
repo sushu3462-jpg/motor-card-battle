@@ -1,1 +1,478 @@
-[]
+[
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-s-2wd",
+    "grade": "S",
+    "model_code": "DBA-C27",
+    "drive": "2WD",
+    "weight_kg": 1630,
+    "seats": 8,
+    "notes": "MR20DD engine; S grade does not use S-HYBRID."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-x-2wd",
+    "grade": "X",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1650,
+    "seats": 8,
+    "notes": "MR20DD engine; S grade does not use S-HYBRID."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-x-v--2wd",
+    "grade": "X VセレクションⅡ",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1680,
+    "seats": 8,
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-g-2wd",
+    "grade": "G",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1680,
+    "seats": 8,
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018---2wd",
+    "grade": "ハイウェイスター",
+    "model_code": "DAA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1650,
+    "seats": 8,
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018--v--2wd",
+    "grade": "ハイウェイスター VセレクションⅡ",
+    "model_code": "DAA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1690,
+    "seats": 8,
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018--g-2wd",
+    "grade": "ハイウェイスター G",
+    "model_code": "DAA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1700,
+    "seats": 8,
+    "notes": "MR20DD + SM24 mild-hybrid motor; engine rated output 150 PS, motor 2.6 PS."
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-x-4wd",
+    "grade": "X",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1740,
+    "seats": 8,
+    "notes": "オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-x-v--4wd",
+    "grade": "X VセレクションⅡ",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1770,
+    "seats": 8,
+    "notes": "オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018-g-4wd",
+    "grade": "G",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1770,
+    "seats": 8,
+    "notes": "オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018---4wd",
+    "grade": "ハイウェイスター",
+    "model_code": "DAA-GFNC27",
+    "drive": "4WD",
+    "weight_kg": 1740,
+    "seats": 8,
+    "notes": "オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2018--v--4wd",
+    "grade": "ハイウェイスター VセレクションⅡ",
+    "model_code": "DAA-GFNC27",
+    "drive": "4WD",
+    "weight_kg": 1770,
+    "seats": 8,
+    "notes": "オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2018-e-power-x-2wd",
+    "grade": "e-POWER X",
+    "model_code": "DAA-HC27",
+    "drive": "2WD",
+    "weight_kg": 1730,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2018-e-power-xv-2wd",
+    "grade": "e-POWER XV",
+    "model_code": "DAA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1750,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2018-e-power--2wd",
+    "grade": "e-POWER ハイウェイスター",
+    "model_code": "DAA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1740,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2018,
+    "year_end": 2019,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/SERENA/C27/1608/www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/serena/1809/specifications/pdf/serena_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2018-e-power-v-2wd",
+    "grade": "e-POWER ハイウェイスター V",
+    "model_code": "DAA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1760,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用エンジンは84 PS / 103 Nm。"
+  }
+]
