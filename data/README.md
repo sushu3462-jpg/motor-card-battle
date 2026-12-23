@@ -224,3 +224,15 @@ Added 11 additional Japanese-market catalogue configurations to the first-genera
 The records use the published 1ZZ-FE output split (132 PS / 170 Nm for FF; 125 PS / 161 Nm for 4WD), 1,794 cc displacement, 4AT, 7 seats, and catalogue curb weights of 1,300 kg (FF) / 1,400 kg (4WD). Toyota/Gazoo catalogue entries are linked per configuration. These are catalogue snapshots and special-edition records, not color variants.
 
 Batch 2 adds 11 records; first-generation WISH currently has 28 records across both batches. Coverage is still being expanded and should not be described as a complete registry of every first-generation catalogue month/package.
+
+
+## First-generation Toyota WISH — final expansion batch — 2026-12-23
+
+Final expansion batch added 9 additional source-referenced catalogue configurations:
+- 2004-05 X NEO Edition: 1.8L FF and 4WD.
+- 2005-09 facelift catalogue: missing 1.8L X 4WD.
+- 2008-06 final catalogue snapshot: 1.8L X FF/4WD, X Aero Sports Package FF/4WD, 2.0L G, and 2.0L Z.
+
+The Toyota/Gazoo model catalogue describes the first-generation WISH range as 1.8L X and 2.0L G/Z, with FF and active-torque-control 4WD availability for the 1.8L line; the Z is the 6-seat wide-body grade. It also identifies the 1.8L 4AT and 2.0L CVT split. See https://gazoo.com/catalog/maker/TOYOTA/WISH/200301/ and Toyota's model archive https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/.
+
+The first-generation WISH dataset now contains 37 catalogue records across the three batches. This is the completed project batch for the requested ZNE1#G / ANE10G / ANE11W scope; records represent documented grade/drivetrain/catalogue combinations, not every monthly production change, dealer option, color, or individual vehicle. As with the rest of the catalogue, the record count must not be interpreted as a count of unique mechanical powertrains.
