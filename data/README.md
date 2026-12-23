@@ -66,3 +66,24 @@ Sources:
 The 2019, 2020 and 2021 catalog snapshots are kept as separate period records because Nissan's model codes, available grades and/or published curb weights change. e-POWER records use EM57 traction-motor output (136 PS / 320 Nm) as the vehicle's driving output; HR12DE is recorded as the 84 PS / 103 Nm generator engine. S-HYBRID records use MR20DD driving-engine output (150 PS / 200 Nm), with SM24 assist motor data kept separately. Color-only variations and option-package permutations are not separate vehicle records.
 
 **Coverage note:** this update adds standard factory grades only. AUTECH, AUTECH SPORTS SPEC, Urban CHROME, XV Aero, early 2016–2018 catalog periods and special/conversion vehicles still require separate source-by-source ingestion. Do not treat this file as the complete C27 production history yet.
+
+
+## Nissan Serena C27 — AUTECH and special editions
+
+Added separate records for Nissan/AUTECH catalogued derivatives (option packages are not counted as separate cars):
+
+- 2019 AUTECH: 2WD, 4WD, AUTECH SPORTS SPEC 2WD, e-POWER AUTECH 2WD.
+- 2020 AUTECH: 2WD, 4WD, AUTECH SPORTS SPEC 2WD, e-POWER AUTECH 2WD, e-POWER AUTECH SPORTS SPEC 2WD.
+- 2021 AUTECH: 2WD, 4WD, AUTECH SPORTS SPEC 2WD, e-POWER AUTECH 2WD, e-POWER AUTECH SPORTS SPEC 2WD.
+- 2020 and 2021 Urban CHROME: e-POWER ハイウェイスターV and ハイウェイスターV, 2WD.
+- 2021 XV エアロ: e-POWER 2WD, gasoline/S-HYBRID 2WD and 4WD.
+
+Sources:
+- 2019 AUTECH: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_autech_specsheet.pdf
+- 2020 AUTECH: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf
+- 2021 AUTECH: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf
+- 2020 Urban CHROME: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20201217/serena_urbanchrome_specsheet.pdf
+- 2021 Urban CHROME: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_urbanchrome_specsheet.pdf
+- 2021 XV Aero: https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_xv_aero_specsheet.pdf
+
+AUTECH Safety Package is an equipment/package variation and is not split into another vehicle record. For AUTECH, the published curb weight is used as the catalogue design value; Nissan notes that actual registered weight can vary because AUTECH vehicles are individually inspected/registered. Package-dependent alternate weights are not separate records.
