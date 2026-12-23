@@ -236,3 +236,13 @@ Final expansion batch added 9 additional source-referenced catalogue configurati
 The Toyota/Gazoo model catalogue describes the first-generation WISH range as 1.8L X and 2.0L G/Z, with FF and active-torque-control 4WD availability for the 1.8L line; the Z is the 6-seat wide-body grade. It also identifies the 1.8L 4AT and 2.0L CVT split. See https://gazoo.com/catalog/maker/TOYOTA/WISH/200301/ and Toyota's model archive https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/.
 
 The first-generation WISH dataset now contains 37 catalogue records across the three batches. This is the completed project batch for the requested ZNE1#G / ANE10G / ANE11W scope; records represent documented grade/drivetrain/catalogue combinations, not every monthly production change, dealer option, color, or individual vehicle. As with the rest of the catalogue, the record count must not be interpreted as a count of unique mechanical powertrains.
+
+
+## Second-generation Toyota WISH (ZGE2#G / ZGE2#W) — batch 1
+
+- Added 6 launch-catalogue records for the Japanese-market second-generation WISH (April 2009).
+- Covered launch grades: 1.8X (FF/4WD), 1.8S (FF/4WD), 2.0G (FF), and 2.0Z (FF).
+- 1.8L 2ZR-FAE and 2.0L 3ZR-FAE engine outputs are recorded separately by drivetrain where applicable.
+- 2.0Z is represented as a 6-seat model; the other listed launch grades are 7-seat.
+- This is batch 1, not a claim that all 2009–2017 catalogue snapshots or special editions are complete. Color-only variants are not separate records.
+- Sources: Toyota vehicle-lineage specifications and Toyota GAZOO catalogue.
