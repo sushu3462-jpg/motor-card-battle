@@ -4346,5 +4346,498 @@
     "model_code": "DAA-GC27",
     "weight_kg": 1740,
     "catalogue_period": "2018-02 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200301/10001678/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2003-x-2wd",
+    "grade": "X",
+    "model_code": "UA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "1.8L FF; 1ZZ-FE.",
+    "catalogue_period": "2003-01 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200301/10001684/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 125,
+    "torque_nm": 161,
+    "id": "toyota-wish-zne14g-2003-x-4wd",
+    "grade": "X",
+    "model_code": "UA-ZNE14G",
+    "drive": "4WD",
+    "weight_kg": 1400,
+    "seats": 7,
+    "notes": "1.8L 4WD; output differs from FF specification.",
+    "catalogue_period": "2003-01 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200301/10001672/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2003-x-e-package",
+    "grade": "X Eパッケージ",
+    "model_code": "UA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "1.8L FF; factory equipment package, not a color variation.",
+    "catalogue_period": "2003-01 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200301/10001683/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2003-x-s-package",
+    "grade": "X Sパッケージ",
+    "model_code": "UA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "1.8L FF; factory aero/equipment package.",
+    "catalogue_period": "2003-01 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "CVT (Super CVT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200304/10004061/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane10g-2003-g",
+    "grade": "G",
+    "model_code": "UA-ANE10G",
+    "drive": "2WD",
+    "weight_kg": 1360,
+    "seats": 7,
+    "notes": "2.0L D-4 direct-injection engine.",
+    "catalogue_period": "2003-04 initial lineup"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2003,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "CVT + 6-speed sequential shift",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200304/10004060/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane11w-2003-z",
+    "grade": "Z",
+    "model_code": "UA-ANE11W",
+    "drive": "2WD",
+    "weight_kg": 1400,
+    "seats": 6,
+    "notes": "2.0L D-4; 6-seat wide-body Z.",
+    "catalogue_period": "2003-04 initial lineup"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2004,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "CVT (Super CVT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200402/10016113/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane10g-2004-g",
+    "grade": "G",
+    "model_code": "CBA-ANE10G",
+    "drive": "2WD",
+    "weight_kg": 1360,
+    "seats": 7,
+    "notes": "2.0L D-4 direct-injection engine.",
+    "catalogue_period": "2004-02 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2004,
+    "year_end": 2004,
+    "market": "JP",
+    "transmission": "CVT + 6-speed sequential shift",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200402/10016112/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane11w-2004-z",
+    "grade": "Z",
+    "model_code": "CBA-ANE11W",
+    "drive": "2WD",
+    "weight_kg": 1400,
+    "seats": 6,
+    "notes": "2.0L D-4; 6-seat wide-body Z.",
+    "catalogue_period": "2004-02 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2004,
+    "year_end": 2005,
+    "market": "JP",
+    "transmission": "CVT (Super CVT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200405/10020508/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane10g-2004-g-neo-edition",
+    "grade": "G NEOエディション",
+    "model_code": "CBA-ANE10G",
+    "drive": "2WD",
+    "weight_kg": 1360,
+    "seats": 7,
+    "notes": "Factory special edition based on G.",
+    "catalogue_period": "2004-05 NEO Edition"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2004,
+    "year_end": 2005,
+    "market": "JP",
+    "transmission": "CVT + 6-speed sequential shift",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200404/10018545/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane11w-2004-z-cba",
+    "grade": "Z",
+    "model_code": "CBA-ANE11W",
+    "drive": "2WD",
+    "weight_kg": 1400,
+    "seats": 6,
+    "notes": "2.0L D-4; 6-seat wide-body Z.",
+    "catalogue_period": "2004-04 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2005,
+    "year_end": 2007,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200509/10029625/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2005-x",
+    "grade": "X",
+    "model_code": "DBA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "1.8L FF.",
+    "catalogue_period": "2005-09 facelift-era catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2005,
+    "year_end": 2007,
+    "market": "JP",
+    "transmission": "CVT (Super CVT-i)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200509/10029621/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane10g-2005-g",
+    "grade": "G",
+    "model_code": "DBA-ANE10G",
+    "drive": "2WD",
+    "weight_kg": 1360,
+    "seats": 7,
+    "notes": "2.0L D-4 direct-injection engine.",
+    "catalogue_period": "2005-09 facelift-era catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2005,
+    "year_end": 2007,
+    "market": "JP",
+    "transmission": "CVT + 6-speed sequential shift",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200509/10029620/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1AZ-FSE",
+      "displacement_cc": 1998,
+      "induction": "NA"
+    },
+    "power_ps": 155,
+    "torque_nm": 192,
+    "id": "toyota-wish-ane11w-2005-z",
+    "grade": "Z",
+    "model_code": "DBA-ANE11W",
+    "drive": "2WD",
+    "weight_kg": 1400,
+    "seats": 6,
+    "notes": "2.0L D-4; 6-seat wide-body Z.",
+    "catalogue_period": "2005-09 facelift-era catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2007,
+    "year_end": 2008,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200706/10041560/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2007-x-l-edition",
+    "grade": "X Lエディション",
+    "model_code": "DBA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "Factory special equipment edition.",
+    "catalogue_period": "2007-06 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2007,
+    "year_end": 2008,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200706/10041562/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2007-x-aero-l-edition",
+    "grade": "X エアロスポーツパッケージ・Lエディション",
+    "model_code": "DBA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "Factory aero/equipment edition.",
+    "catalogue_period": "2007-06 catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2008,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200806/10048920/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 132,
+    "torque_nm": 170,
+    "id": "toyota-wish-zne10g-2008-x-limited",
+    "grade": "Xリミテッド",
+    "model_code": "DBA-ZNE10G",
+    "drive": "2WD",
+    "weight_kg": 1300,
+    "seats": 7,
+    "notes": "Factory special edition.",
+    "catalogue_period": "2008-06 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZNE1#G / ANE10G / ANE11W",
+    "year_start": 2008,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "4AT (Super ECT)",
+    "sources": [
+      "https://toyota.jp/ucar/catalog/brand-TOYOTA/car-WISH/200806/10048921/"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "1ZZ-FE",
+      "displacement_cc": 1794,
+      "induction": "NA"
+    },
+    "power_ps": 125,
+    "torque_nm": 161,
+    "id": "toyota-wish-zne14g-2008-x-limited-4wd",
+    "grade": "Xリミテッド",
+    "model_code": "CBA-ZNE14G",
+    "drive": "4WD",
+    "weight_kg": 1400,
+    "seats": 7,
+    "notes": "Factory special edition; 1.8L 4WD.",
+    "catalogue_period": "2008-06 final catalogue"
   }
 ]
