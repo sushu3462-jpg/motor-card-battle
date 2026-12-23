@@ -1951,5 +1951,727 @@
       "torque_nm": 48
     },
     "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2019,
+    "year_end": 2020,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2019-autech-2wd",
+    "grade": "AUTECH",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1700,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2019,
+    "year_end": 2020,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2019-autech-4wd",
+    "grade": "AUTECH",
+    "model_code": "DAA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1800,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。 AUTECH専用架装仕様。オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2019,
+    "year_end": 2020,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2019-autech-sports-spec-2wd",
+    "grade": "AUTECH SPORTS SPEC",
+    "model_code": "DAA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1750,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2019,
+    "year_end": 2020,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20190801/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2019-e-power-autech-2wd",
+    "grade": "e-POWER AUTECH",
+    "model_code": "DAA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1760,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2020-autech-2wd",
+    "grade": "AUTECH",
+    "model_code": "5AA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1700,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2020-autech-4wd",
+    "grade": "AUTECH",
+    "model_code": "5AA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1790,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2020-autech-sports-spec-2wd",
+    "grade": "AUTECH SPORTS SPEC",
+    "model_code": "5AA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1740,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2020-e-power-autech-2wd",
+    "grade": "e-POWER AUTECH",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1780,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20200817/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2020-e-power-autech-sports-spec-2wd",
+    "grade": "e-POWER AUTECH SPORTS SPEC",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1840,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-autech-2wd",
+    "grade": "AUTECH",
+    "model_code": "5AA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1700,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-autech-4wd",
+    "grade": "AUTECH",
+    "model_code": "5AA-GNC27",
+    "drive": "4WD",
+    "weight_kg": 1790,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。AUTECH専用架装仕様。オートコントロール4WD。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-autech-sports-spec-2wd",
+    "grade": "AUTECH SPORTS SPEC",
+    "model_code": "5AA-GC27",
+    "drive": "2WD",
+    "weight_kg": 1740,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。専用ECM・専用サスペンション・専用ボディ補強・17インチタイヤ装着のSPORTS SPEC。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2021-e-power-autech-2wd",
+    "grade": "e-POWER AUTECH",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1780,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。AUTECH専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_autech_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2021-e-power-autech-sports-spec-2wd",
+    "grade": "e-POWER AUTECH SPORTS SPEC",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1840,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。e-POWER AUTECH専用SPORTS SPEC。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20201217/serena_urbanchrome_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2020-e-power-highway-star-v-urban-chrome-2wd",
+    "grade": "e-POWER ハイウェイスターV アーバンクロム",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1790,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2020,
+    "year_end": 2021,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20201217/serena_urbanchrome_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2020-highway-star-v-urban-chrome-2wd",
+    "grade": "ハイウェイスターV アーバンクロム",
+    "model_code": "5AA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1720,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_urbanchrome_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2021-e-power-highway-star-v-urban-chrome-2wd",
+    "grade": "e-POWER ハイウェイスターV アーバンクロム",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1780,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。アーバンクロム専用仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_urbanchrome_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-highway-star-v-urban-chrome-2wd",
+    "grade": "ハイウェイスターV アーバンクロム",
+    "model_code": "5AA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1720,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。アーバンクロム専用仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_xv_aero_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "HR12DE",
+      "displacement_cc": 1198,
+      "induction": "NA",
+      "role": "発電用"
+    },
+    "power_ps": 136,
+    "torque_nm": 320,
+    "id": "nissan-serena-c27-2021-e-power-xv-aero-2wd",
+    "grade": "e-POWER XV エアロ",
+    "model_code": "6AA-HFC27",
+    "drive": "2WD",
+    "weight_kg": 1770,
+    "seats": 7,
+    "motor": {
+      "code": "EM57",
+      "type": "交流同期電動機",
+      "power_ps": 136,
+      "torque_nm": 320
+    },
+    "notes": "e-POWER。power_ps/torque_nmは駆動用モーターの値。発電用HR12DEは84 PS / 103 Nm。XV エアロ専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_xv_aero_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-xv-aero-2wd",
+    "grade": "XV エアロ",
+    "model_code": "5AA-GFC27",
+    "drive": "2WD",
+    "weight_kg": 1710,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。"
+  },
+  {
+    "maker": "NISSAN",
+    "name": "SERENA",
+    "generation": "C27",
+    "year_start": 2021,
+    "year_end": 2022,
+    "market": "JP",
+    "transmission": "エクストロニックCVT",
+    "sources": [
+      "https://history.nissan.co.jp/ARCHIVES/PDF/SERENA/C27/20211124/serena_xv_aero_specsheet.pdf"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "MR20DD-SM24",
+      "displacement_cc": 1997,
+      "induction": "NA"
+    },
+    "power_ps": 150,
+    "torque_nm": 200,
+    "id": "nissan-serena-c27-2021-xv-aero-4wd",
+    "grade": "XV エアロ",
+    "model_code": "5AA-GFNC27",
+    "drive": "4WD",
+    "weight_kg": 1790,
+    "seats": 8,
+    "motor": {
+      "code": "SM24",
+      "type": "交流同期電動機",
+      "power_ps": 2.6,
+      "torque_nm": 48
+    },
+    "notes": "MR20DD + SM24スマートシンプルハイブリッド。power_ps/torque_nmは走行用エンジンの値。XV エアロ専用架装仕様。オートコントロール4WD。"
   }
 ]
