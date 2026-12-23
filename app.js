@@ -75,7 +75,7 @@ function importJSON(){
   const parsed=JSON.parse($("vehicle-json").value);if(!Array.isArray(parsed)||!parsed.length)throw Error("JSONは1台以上の配列にしてください。");
   const ids=new Set(cars.map(c=>c.id));const batch=[];
   for(const c of parsed){if(!validCar(c))throw Error("必須項目または出典URLが不足しています: "+(c?.id||"ID不明"));if(ids.has(c.id)||batch.some(x=>x.id===c.id))throw Error("IDが重複しています: "+c.id);batch.push({...c,verification:c.verification==="verified"?"verified":"unverified"});}
-  importedCars.push(...batch);cars=[...DEMO_CARS,...importedCars];save();renderAll();$("import-status").textContent=batch.length+"台を登録しました。";
+  importedCars.push(...batch);cars=[...DEMO_CARS,...catalogueCars,...importedCars];save();renderAll();$("import-status").textContent=batch.length+"台を登録しました。";
  }catch(e){$("import-status").textContent="登録できません: "+e.message;}
 }
 function exportJSON(){const blob=new Blob([JSON.stringify(importedCars,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download="motor-card-battle-vehicles.json";a.click();URL.revokeObjectURL(url)}
