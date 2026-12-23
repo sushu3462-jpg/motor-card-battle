@@ -4139,7 +4139,6 @@
     "grade": "AUTECH",
     "drive": "2WD",
     "weight": 1700,
-    "model": "DAA-GC27",
     "notes": "2018年2月発売の初期AUTECH。ベース車はセレナ X。",
     "maker": "NISSAN",
     "name": "SERENA",
@@ -4160,14 +4159,14 @@
     "sources": [
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
     ],
-    "verification": "verified"
+    "verification": "verified",
+    "model_code": "DAA-GC27"
   },
   {
     "id": "nissan-serena-c27-2018-feb-autech-4wd",
     "grade": "AUTECH",
     "drive": "4WD",
     "weight": 1780,
-    "model": "DAA-GNC27",
     "notes": "2018年2月発売の初期AUTECH。ベース車はセレナ X。オートコントロール4WD。",
     "maker": "NISSAN",
     "name": "SERENA",
@@ -4188,14 +4187,14 @@
     "sources": [
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
     ],
-    "verification": "verified"
+    "verification": "verified",
+    "model_code": "DAA-GNC27"
   },
   {
     "id": "nissan-serena-c27-2018-feb-autech-sports-spec-2wd",
     "grade": "AUTECH SPORTS SPEC",
     "drive": "2WD",
     "weight": 1740,
-    "model": "DAA-GC27",
     "notes": "2018年2月発売のAUTECH SPORTS SPEC。専用ECM・サスペンション・ボディ補強等。",
     "maker": "NISSAN",
     "name": "SERENA",
@@ -4216,6 +4215,7 @@
     "sources": [
       "https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf"
     ],
-    "verification": "verified"
+    "verification": "verified",
+    "model_code": "DAA-GC27"
   }
 ]
