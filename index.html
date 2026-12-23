@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#10151d">
+  <meta name="description" content="Real-world cars, tuning and head-to-head battles.">
   <title>MOTOR CARD BATTLE</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -14,23 +15,77 @@
   </header>
   <main>
     <section class="hero">
-      <p class="eyebrow">GARAGE / TUNING / BATTLE</p>
+      <p class="eyebrow">BUILD YOUR MACHINE</p>
       <h1>愛車を鍛えて、勝負しよう。</h1>
-      <p>実在する車両データをベースに、チューニングとバトルを楽しむカードゲーム。</p>
+      <p>実在車両の仕様を土台に、パーツ交換で自分だけのマシンを作る。</p>
+      <div class="hero-pills"><span>VEHICLE DATABASE</span><span>AFTERMARKET TUNING</span><span>0–400m BATTLE</span></div>
     </section>
     <nav class="tabs" aria-label="メインメニュー">
       <button class="tab active" data-panel="garage">ガレージ</button>
       <button class="tab" data-panel="tuning">チューニング</button>
       <button class="tab" data-panel="battle">バトル</button>
+      <button class="tab" data-panel="database">データ管理</button>
     </nav>
+
     <section id="garage" class="panel">
       <div class="section-heading"><div><p class="eyebrow">YOUR COLLECTION</p><h2>ガレージ</h2></div><span id="car-count">0台</span></div>
-      <div id="car-list" class="car-grid"><p class="empty">車両データを準備中です。</p></div>
+      <div class="toolbar"><input id="garage-search" type="search" placeholder="車名・メーカー・型式・グレードで検索"><select id="garage-sort" aria-label="並び替え"><option value="name">車名順</option><option value="power">最高出力順</option><option value="year">年式順</option></select></div>
+      <div id="car-list" class="car-grid"><p class="empty">車両データを読み込み中…</p></div>
     </section>
-    <section id="tuning" class="panel" hidden><h2>チューニング</h2><p>車両データの追加後にパーツ強化を実装します。</p></section>
-    <section id="battle" class="panel" hidden><h2>バトル</h2><p>0–400m / 最高速 / ワインディングの各モードを予定。</p></section>
+
+    <section id="tuning" class="panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">BUILD / UPGRADE</p><h2>チューニング</h2></div><span class="subtle">交換パーツは車両ごとに保存</span></div>
+      <div class="tuning-layout">
+        <div class="surface">
+          <label for="tune-car">チューニングする車両</label><select id="tune-car"></select>
+          <div id="tune-base" class="base-spec"></div>
+          <label for="part-category">パーツカテゴリー</label><select id="part-category"></select>
+          <label for="part-choice">装着パーツ</label><select id="part-choice"></select>
+          <button id="install-part" class="primary">パーツを装着する</button>
+          <p class="hint">性能変化はゲーム内バランス用の推定値です。実車での出力・タイムを保証するものではありません。</p>
+        </div>
+        <div class="surface">
+          <h3>現在のセットアップ</h3><div id="installed-parts" class="part-list"></div>
+          <div id="tuned-stats" class="stat-grid"></div>
+          <button id="reset-tuning" class="secondary">純正状態に戻す</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="battle" class="panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">HEAD TO HEAD</p><h2>バトル</h2></div><span class="subtle">シミュレーション</span></div>
+      <div class="surface battle-box">
+        <label for="battle-car-a">自分のマシン</label><select id="battle-car-a"></select>
+        <label for="battle-car-b">対戦相手</label><select id="battle-car-b"></select>
+        <label for="battle-mode">バトルモード</label>
+        <select id="battle-mode"><option value="drag">0–400m（ゼロヨン）</option><option value="power">最高出力チェック</option><option value="grip">コーナリング評価</option><option value="overall">総合評価</option></select>
+        <button id="run-battle" class="primary">BATTLE START</button>
+        <div id="battle-result" class="battle-result" aria-live="polite">車両を選択してバトルを開始！</div>
+      </div>
+    </section>
+
+    <section id="database" class="panel" hidden>
+      <div class="section-heading"><div><p class="eyebrow">REAL VEHICLE RECORDS</p><h2>車両データ管理</h2></div><span id="database-count" class="subtle">0 verified records</span></div>
+      <div class="surface">
+        <h3>車両データをJSONで追加</h3>
+        <p class="hint">実在する仕様を1グレード単位で登録。色違いだけの重複登録はしません。必須項目や形式は data/README.md を確認してください。</p>
+        <textarea id="vehicle-json" rows="12" spellcheck="false" placeholder='[ { "id": "toyota-example-grade", "maker": "TOYOTA", "name": "車名", "generation": "型式・世代", "year_start": 2020, "year_end": 2022, "grade": "正確なグレード名", "engine": { "code": "エンジン型式", "displacement_cc": 2000, "induction": "NA" }, "power_ps": 150, "torque_nm": 190, "drive": "FF", "transmission": "CVT", "market": "JP", "weight_kg": 1400, "sources": ["https://メーカー公式URL"], "verification": "verified" } ]'></textarea>
+        <div class="button-row"><button id="import-vehicles" class="primary">JSONを検証して登録</button><button id="export-vehicles" class="secondary">登録データをJSON出力</button></div>
+        <p id="import-status" class="hint" role="status"></p>
+      </div>
+      <div class="surface data-rules">
+        <h3>データ品質ルール</h3>
+        <ul>
+          <li>世代・年式・グレード・エンジン・駆動方式・市場を区別。</li>
+          <li>色違い・内外装色違いだけでは別レコードにしない。</li>
+          <li>メーカー公式カタログや公式アーカイブを優先し、出典URLを保存。</li>
+          <li>不明な数値は推測で埋めず、項目を省略する。</li>
+          <li>同じ仕様の重複IDや重複レコードは登録しない。</li>
+        </ul>
+      </div>
+    </section>
   </main>
-  <footer>Vehicle specifications are being built from real-world references.</footer>
+  <footer>Real-world specifications and in-game performance estimates are kept separate.</footer>
   <script src="app.js"></script>
 </body>
 </html>
