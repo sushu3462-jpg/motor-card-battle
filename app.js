@@ -1,6 +1,6 @@
 /* MOTOR CARD BATTLE — client-side prototype.
  * Vehicle specs and game balance are intentionally kept separate.
- * Demo vehicles are illustrative only; verified catalogue starts empty.
+ * Demo vehicles are illustrative only; sourced catalogue records are loaded separately.
  */
 const DEMO_CARS = [
   { id:"demo-crown-s200",maker:"TOYOTA",name:"Crown Athlete",generation:"S200",year_start:2008,year_end:2008,grade:"G (DEMO)",engine:{code:"3.5L V6 (demo)",displacement_cc:3500,induction:"NA"},power_ps:315,torque_nm:377,drive:"FR",transmission:"AT",weight_kg:1650,market:"JP",verification:"demo",sources:[] },
@@ -109,3 +109,4 @@ $("install-part").addEventListener("click",()=>{
 $("reset-tuning").addEventListener("click",()=>{delete tunes[activeTuneId];save();renderAll()});
 $("import-vehicles").addEventListener("click",importJSON);$("export-vehicles").addEventListener("click",exportJSON);$("run-battle").addEventListener("click",battle);
 renderAll();
+loadCatalogue();
