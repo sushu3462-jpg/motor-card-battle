@@ -173,3 +173,20 @@ Audit caveats:
 - The standard grade snapshots and AUTECH/Urban CHROME/XV Aero PDFs are published catalogue snapshots, not a VIN-level or every-month production registry.
 - AUTECH/Rider curb weights are catalogue design values; AUTECH explicitly notes that actual registered weight can vary after individual inspection/registration.
 - This audit validates structure and the cited source tables sampled here; it does not certify every field in every one of the 129 rows as independently rechecked.
+
+
+## Catalogue period field — 2026-12-23
+
+All 129 C27 records now include `catalogue_period`, a human-readable source-snapshot label displayed in the garage alongside model year. This distinguishes February 2018 and September 2018 snapshots, as well as the August 2020 standard specification update from the December 2020 Urban CHROME launch. Values are source-snapshot labels, not claims that every individual vehicle was manufactured in that month.
+
+| Catalogue snapshot | Records |
+|---|---:|
+| 2016-08 launch | 12 |
+| 2017 late catalogue | 18 |
+| 2018-02 catalogue | 19 |
+| 2018-09 catalogue | 16 |
+| 2019-08 facelift | 21 |
+| 2020-08 specification update | 22 |
+| 2020-12 Urban CHROME | 2 |
+| 2021-11 late lineup | 19 |
+| **Total** | **129** |
