@@ -101,3 +101,19 @@ Sources:
 - 2018-02 C27 official specification sheet: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1802/pdf/serena_specsheet.pdf
 
 The 2018-02 records are kept distinct from the September 2018 snapshot because grade names, model codes, and published curb weights differ. The 2017 data is explicitly a late-2017 catalogue period; it is not used as a proxy for the August 2016 launch lineup.
+
+
+## Nissan Serena C27 — 2016 launch and Rider
+
+Added:
+- 2016 launch standard grades: S 2WD; X, G and ハイウェイスター in 2WD/4WD; ハイウェイスター G 2WD (8 configurations).
+- 2016 AUTECH Rider: 2WD and 4WD.
+- 2016 Rider AUTECH 30th Anniversary: 2WD and 4WD (limited run through March 2017).
+
+Sources:
+- Nissan 2016-08-24 launch release: https://global.nissannews.com/ja-JP/releases/160824-01-j
+- Nissan C27 specification sheet: https://www3.nissan.co.jp/content/dam/Nissan/jp/vehicles/SERENA/pdf/serena_specification.pdf
+- AUTECH 2016 Rider brochure/specification: https://www.autech.co.jp/history/sv/serena_rider_2016.pdf
+- AUTECH Rider 30th Anniversary brochure/specification: https://www.autech.co.jp/history/sv/serena_rider_30th.pdf
+
+The ProPILOT Edition is treated as an equipment/package variation of the corresponding mechanical grade, not duplicated as a separate powertrain/vehicle configuration. Standard launch weights are taken from the Nissan C27 specification sheet; AUTECH Rider weights are from AUTECH's specification tables.
