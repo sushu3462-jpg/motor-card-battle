@@ -3134,7 +3134,7 @@
     "torque_nm": 320,
     "id": "nissan-serena-c27-2018-feb-ep-xv-2wd",
     "grade": "e-POWER XV",
-    "model_code": "DAA-HC27",
+    "model_code": "DAA-HFC27",
     "drive": "2WD",
     "weight_kg": 1750,
     "seats": 7,
@@ -3873,8 +3873,8 @@
     "seats": 8,
     "body_type": "ミニバン",
     "sources": [
-      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
-      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf"
+      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf",
+      "https://www.autech.co.jp/release/20160824_01.html"
     ],
     "verification": "verified",
     "notes": "AUTECH架装のライダー。ベース車はセレナ X。"
@@ -3902,8 +3902,8 @@
     "seats": 8,
     "body_type": "ミニバン",
     "sources": [
-      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
-      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf"
+      "https://www.autech.co.jp/history/sv/serena_rider_2016.pdf",
+      "https://www.autech.co.jp/release/20160824_01.html"
     ],
     "verification": "verified",
     "notes": "AUTECH架装のライダー。ベース車はセレナ X。オートコントロール4WD。"
@@ -3931,8 +3931,8 @@
     "seats": 8,
     "body_type": "ミニバン",
     "sources": [
-      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
-      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf"
+      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf",
+      "https://www.autech.co.jp/history/sv/serena_rider_30th_anniversary_2016.html"
     ],
     "verification": "verified",
     "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。"
@@ -3960,8 +3960,8 @@
     "seats": 8,
     "body_type": "ミニバン",
     "sources": [
-      "https://global.nissannews.com/ja-JP/releases/160824-01-j",
-      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf"
+      "https://www.autech.co.jp/history/sv/serena_rider_30th.pdf",
+      "https://www.autech.co.jp/history/sv/serena_rider_30th_anniversary_2016.html"
     ],
     "verification": "verified",
     "notes": "2017年3月末までの期間限定特別仕様車。AUTECH 30周年専用装備。オートコントロール4WD。"
@@ -3975,7 +3975,7 @@
     "year_end": 2018,
     "market": "JP",
     "grade": "ライダー",
-    "model_code": "DAA-CGC27",
+    "model_code": "DAA-GC27",
     "drive": "2WD",
     "transmission": "エクストロニックCVT",
     "engine": {
@@ -4031,7 +4031,7 @@
     "year_end": 2018,
     "market": "JP",
     "grade": "ライダー Vセレクション",
-    "model_code": "DAA-CGC27",
+    "model_code": "DAA-GC27",
     "drive": "2WD",
     "transmission": "エクストロニックCVT",
     "engine": {
@@ -4087,7 +4087,7 @@
     "year_end": 2018,
     "market": "JP",
     "grade": "ライダー Vセレクション ブラックレザー",
-    "model_code": "DAA-CGC27",
+    "model_code": "DAA-GC27",
     "drive": "2WD",
     "transmission": "エクストロニックCVT",
     "engine": {
