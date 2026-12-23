@@ -246,3 +246,13 @@ The first-generation WISH dataset now contains 37 catalogue records across the t
 - 2.0Z is represented as a 6-seat model; the other listed launch grades are 7-seat.
 - This is batch 1, not a claim that all 2009–2017 catalogue snapshots or special editions are complete. Color-only variants are not separate records.
 - Sources: Toyota vehicle-lineage specifications and Toyota GAZOO catalogue.
+
+
+## Second-generation Toyota WISH (ZGE2#G / ZGE2#W) — final batch
+
+- Added 31 additional Japanese-market catalogue configurations across the 2010 X HID Selection, 2011 S Monotone, 2012-04, 2014-04, and 2015-05 catalogue periods.
+- Covered factory grades and drivetrains: 1.8X, 1.8X HID Selection, 1.8G, 1.8A, 1.8S, 1.8S Monotone, and 2.0Z. Where offered, FF/4WD are distinct mechanical configurations.
+- 1.8L 2ZR-FAE and 2.0L 3ZR-FAE outputs reflect the applicable catalogue period; the 2015 specification sheet records 143 PS / 173 Nm (1.8L FF), 130 PS / 161 Nm (1.8L 4WD), and 152 PS / 193 Nm (2.0Z).
+- 2.0Z is a 6-seat configuration; the 1.8 grades listed here are 7-seat.
+- The second-generation WISH project batch now covers the launch and selected major catalogue updates through the final 2015-05 lineup. This is not a claim that every monthly catalogue revision, dealer option, or welfare conversion is represented. Color-only variants are not separate records.
+- Sources include Toyota catalogue pages and the official 2015 specification sheet.
