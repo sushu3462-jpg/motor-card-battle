@@ -5419,5 +5419,185 @@
     "seats": 6,
     "notes": "2.0L D-4; 6-seat wide-body grade.",
     "catalogue_period": "2008-06 final catalogue"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 144,
+    "torque_nm": 176,
+    "id": "toyota-wish-zge2-zge20g-2009-18x-2wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE20G",
+    "drive": "2WD",
+    "weight_kg": 1340,
+    "seats": 7,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 133,
+    "torque_nm": 164,
+    "id": "toyota-wish-zge2-zge25g-2009-18x-4wd",
+    "grade": "1.8X",
+    "model_code": "DBA-ZGE25G",
+    "drive": "4WD",
+    "weight_kg": 1440,
+    "seats": 7,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 144,
+    "torque_nm": 176,
+    "id": "toyota-wish-zge2-zge20w-2009-18s-2wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE20W",
+    "drive": "2WD",
+    "weight_kg": 1360,
+    "seats": 7,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "2ZR-FAE",
+      "displacement_cc": 1797,
+      "induction": "NA"
+    },
+    "power_ps": 133,
+    "torque_nm": 164,
+    "id": "toyota-wish-zge2-zge25w-2009-18s-4wd",
+    "grade": "1.8S",
+    "model_code": "DBA-ZGE25W",
+    "drive": "4WD",
+    "weight_kg": 1440,
+    "seats": 7,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "3ZR-FAE",
+      "displacement_cc": 1986,
+      "induction": "NA"
+    },
+    "power_ps": 158,
+    "torque_nm": 196,
+    "id": "toyota-wish-zge2-zge21g-2009-20g-2wd",
+    "grade": "2.0G",
+    "model_code": "DBA-ZGE21G",
+    "drive": "2WD",
+    "weight_kg": 1380,
+    "seats": 7,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
+  },
+  {
+    "maker": "TOYOTA",
+    "name": "WISH",
+    "generation": "ZGE2#G / ZGE2#W",
+    "year_start": 2009,
+    "year_end": 2009,
+    "market": "JP",
+    "transmission": "Super CVT-i (7速スポーツシーケンシャルシフト付)",
+    "sources": [
+      "https://gazoo.com/catalog/maker/TOYOTA/WISH/200904/",
+      "https://www.toyota.co.jp/jpn/company/history/75years/vehicle_lineage/car/id60000991/index.html"
+    ],
+    "verification": "verified",
+    "body_type": "ミニバン",
+    "engine": {
+      "code": "3ZR-FAE",
+      "displacement_cc": 1986,
+      "induction": "NA"
+    },
+    "power_ps": 158,
+    "torque_nm": 196,
+    "id": "toyota-wish-zge2-zge22w-2009-20z-2wd",
+    "grade": "2.0Z",
+    "model_code": "DBA-ZGE22W",
+    "drive": "2WD",
+    "weight_kg": 1420,
+    "seats": 6,
+    "notes": "2009年4月発売時の国内仕様。色違いは別レコードにしていない。",
+    "catalogue_period": "2009-04 launch"
   }
 ]
