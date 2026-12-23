@@ -110,7 +110,6 @@ $("part-category").addEventListener("change",renderTuning);
 $("install-part").addEventListener("click",()=>{
  const c=cars.find(x=>x.id===activeTuneId),group=PARTS.find(p=>p.category===$("part-category").value),part=group?.items[Number($("part-choice").value)];if(!c||!part)return;
  const equipped=installed(c);equipped[group.category]={name:part[0],effects:part.slice(1)};tunes[c.id]=equipped;save();renderAll();
-loadCatalogue();
 });
 $("reset-tuning").addEventListener("click",()=>{delete tunes[activeTuneId];save();renderAll()});
 $("import-vehicles").addEventListener("click",importJSON);$("export-vehicles").addEventListener("click",exportJSON);$("run-battle").addEventListener("click",battle);
