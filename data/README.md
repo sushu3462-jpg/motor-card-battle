@@ -140,3 +140,22 @@ Added the initial AUTECH lineup released in February 2018:
 
 Source: https://www.nissan-cdn.net/content/dam/Nissan/jp/vehicles/serena/1801/pdf/serena_autech_specification.pdf
 These are kept separate from the later 2019 facelift AUTECH records because the published curb weights and specification period differ.
+
+
+## C27 ingestion checkpoint
+
+Current vehicles.json contains **129 verified Japanese-market C27 Serena passenger-car configurations**, grouped by catalogue period:
+
+| Period | Records |
+|---|---:|
+| 2016 launch | 12 |
+| 2017 late catalogue | 18 |
+| 2018 catalogue periods (February and September, including initial AUTECH) | 35 |
+| 2019 facelift | 21 |
+| 2020 specification improvement / Urban CHROME | 24 |
+| 2021 late lineup / XV Aero / Urban CHROME / AUTECH | 19 |
+| **Total** | **129** |
+
+All 129 entries have a unique ID and the required grade, model code, drivetrain, year period, engine, power, torque, curb weight, seating capacity, source URL and verified status. Catalogue snapshots remain separate where grade availability, model code or published specification changes.
+
+**Scope boundary:** this checkpoint covers Japanese-market passenger-car grades and the documented Rider/AUTECH/Urban CHROME/XV Aero derivatives. It does not yet enumerate every Life Care Vehicle (LV) conversion, step-type conversion, wheelchair/seat-lift conversion, commercial/base-B derivative, or every equipment-only package. ProPILOT and Safety Package variations are not duplicated when the underlying vehicle specification is unchanged. Those conversion/body variants require their own separate source-backed batch before claiming every C27 catalogued body configuration is covered.
